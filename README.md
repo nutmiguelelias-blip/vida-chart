@@ -43,3 +43,9 @@ El análisis se ejecuta en el dispositivo. La aplicación no envía imágenes, n
 - [Guía de reproducción y contribuciones](CONTRIBUTING.md). Los informes de prueba deben omitir fotografías, nombres, ubicaciones y metadatos.
 
 Copyright © 2026 nutmiguelelias-blip y colaboradores de V.I.D.A. Carta. [Licencia MIT](LICENSE) para el código y las cartas originales. Conserva el aviso en las copias y versiones modificadas.
+
+## ¿Me invitas un café? ☕
+
+Si esta herramienta te sirvió, [invítame un café de **50 MXN** en Ko-fi](https://ko-fi.com/01393067). ¡Que si no, me muero de hambre! JAJAJAJ 😄
+
+La aportación es voluntaria. La herramienta sigue siendo gratuita y de código abierto.

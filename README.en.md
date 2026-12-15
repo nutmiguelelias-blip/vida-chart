@@ -28,3 +28,9 @@ This is an experimental release with [digital tests and negative controls](docs/
 Run `npm test` and `npm start` with Node.js 22 or later. No runtime packages are needed. Open the local address shown in the terminal.
 
 Copyright © 2026 nutmiguelelias-blip and V.I.D.A. Carta contributors. The original source and charts are available under the [MIT License](LICENSE). Retain the notice with copies and modifications.
+
+## Buy me a coffee ☕
+
+If this helped you, [buy me a coffee for **50 MXN** on Ko-fi](https://ko-fi.com/01393067). Help keep a hungry developer fed! 😄
+
+Donations are optional. The tool stays free and open source.
