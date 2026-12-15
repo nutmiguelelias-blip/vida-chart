@@ -2,7 +2,7 @@
 
 **¿Se puede leer el detalle o solo parece nítido?** Imprime una hoja con un patrón conocido, toma una foto y comprueba, celda por celda, qué información se conserva. La herramienta sirve para comparar dos ajustes de cámara, dos exportaciones o una imagen antes y después de comprimirla.
 
-**[Abrir la herramienta](https://nutmiguelelias-blip.github.io/vida-chart/)** · [English](README.en.md) · [Descargar sin conexión](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.zip) · [Un solo HTML](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.html)
+**[Abrir la herramienta](https://nutmiguelelias-blip.github.io/vida-chart/)** · [English](README.en.md) · [Descargar sin conexión](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.zip) · [Un solo HTML](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.html) · [Hugging Face](https://huggingface.co/spaces/Mikimouse2298/vida-chart)
 
 ![Lectura del ejemplo de desenfoque, con las celdas inciertas en gris](docs/demo.png)
 

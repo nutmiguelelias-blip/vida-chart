@@ -2,7 +2,7 @@
 
 **Can you recover the detail, or does the photo just look sharp?** Print a known pattern and check what survives, one cell at a time. Compare camera settings, scanner output or a photo before and after compression.
 
-**[Open in English](https://nutmiguelelias-blip.github.io/vida-chart/?lang=en)** · [Español](README.md) · [Offline ZIP](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.zip) · [Single HTML file](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.html)
+**[Open in English](https://nutmiguelelias-blip.github.io/vida-chart/?lang=en)** · [Español](README.md) · [Offline ZIP](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.zip) · [Single HTML file](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.html) · [Hugging Face](https://huggingface.co/spaces/Mikimouse2298/vida-chart)
 
 ## Quick start
 
