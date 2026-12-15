@@ -40,4 +40,4 @@ Copyright © 2026 nutmiguelelias-blip and V.I.D.A. Carta contributors. The origi
 
 ## Optional support
 
-If VIDA helped you, [buy me a **3 USD** coffee or support the project with **7 USD** on Ko-fi](https://ko-fi.com/01393067). Otherwise I might just starve! 😂 Giving is optional. The tool is always free.
+If VIDA helped you, [buy me a **3 USD** coffee or support the project with **7 USD**](https://ko-fi.com/01393067). If you can’t contribute today, enjoy the tool just the same. It’s free.

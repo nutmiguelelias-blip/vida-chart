@@ -55,4 +55,4 @@ Copyright © 2026 nutmiguelelias-blip y colaboradores de V.I.D.A. Carta. [Licenc
 
 ## Apoyo voluntario
 
-Si VIDA te sirvió, [invítame un café de **50 MXN** en Ko-fi](https://ko-fi.com/01393067). ¡Que si no, me muero de hambre! JAJAJAJ 😄 La aportación es voluntaria. La herramienta sigue siendo gratuita.
+Si VIDA te sirvió, [invítame un café de **3 USD** o apoya el proyecto con **7 USD**](https://ko-fi.com/01393067). Si hoy no puedes, disfruta la herramienta igual. Es gratis.
