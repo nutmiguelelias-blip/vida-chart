@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Imprime una carta gratuita y mide qué celdas conserva la foto. Análisis en tu dispositivo. Free, local print and camera detail test.">
+  <meta name="theme-color" content="#ffffff">
+  <title>V.I.D.A. Carta · Prueba de detalle</title>
+  <link rel="icon" href="app/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="app/style.css">
+  <script src="app/target.js" defer></script>
+  <script src="app/geometry.js" defer></script>
+  <script src="app/measure.js" defer></script>
+  <script src="app/demo.js" defer></script>
+  <script src="app/print-sample.js" defer></script>
+  <script src="app/language.js" defer></script>
+  <script src="app/ui.js" defer></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 2.5V16m-5.5-5.5L12 16l5.5-5.5M3 15v5a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-5"/></symbol>
+  <symbol id="open" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="add" viewBox="0 0 24 24"><path d="M20.5 11V4a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v15a1 1 0 0 0 1 1h9M2 16l5-5 4 4 5-6 4.5 4.5M18.5 14v8M14.5 18h8"/><circle cx="7" cy="7" r=".8"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M5 3.7a.8.8 0 0 1 1.2-.7l14.6 8.3a.8.8 0 0 1 0 1.4L6.2 21a.8.8 0 0 1-1.2-.7Z"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="1.5"/><path d="M7 10V7a5 5 0 0 1 10 0v3"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+  <symbol id="back" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+</svg>
+<header>
+  <a class="brand" href="./index.html" aria-label="V.I.D.A. Carta">
+    <img src="app/mark.svg" alt="" width="62" height="62"><strong>V.I.D.A.</strong><span class="slash">/</span><span>Carta</span>
+  </a>
+  <nav>
+    <button type="button" id="how" class="link" data-t="how">Cómo funciona</button>
+    <a class="repo" href="https://github.com/nutmiguelelias-blip/vida-chart" target="_blank" rel="noopener noreferrer">GitHub <svg aria-hidden="true"><use href="#open"/></svg></a>
+    <div class="lang"><button class="link" id="es" lang="es" aria-pressed="true" aria-label="Español">ES</button><span>/</span><button class="link" id="en" lang="en" aria-pressed="false" aria-label="English">EN</button></div>
+  </nav>
+</header>
+<main id="main">
+  <noscript>Activa JavaScript para analizar una foto. Enable JavaScript for local analysis.</noscript>
+  <div id="error" class="error" role="alert" hidden></div>
+  <section id="intro" aria-labelledby="title">
+    <div class="heading">
+      <h1 id="title" tabindex="-1" data-t="title">Prueba de detalle</h1>
+      <p class="lead" data-t="lead">Comprueba cuánto detalle conserva una foto de la carta impresa.</p>
+    </div>
+    <div class="workbench">
+      <button id="zoom" class="stage paper" type="button" aria-label="Ampliar la carta">
+        <img id="preview" alt="Carta con cuatro marcas, estrella central y tres recuadros de textura" width="2101" height="2971">
+        <span class="legend" data-t="legend">PATRÓN 01 / R1</span>
+        <svg aria-hidden="true"><use href="#expand"/></svg>
+      </button>
+      <div class="steps">
+        <section class="step">
+          <span class="number" aria-hidden="true">01</span>
+          <div><h2 data-t="print">Imprime la carta</h2>
+            <p data-t="printInfo">Elige tu papel e imprime al 100 %.</p>
+            <div class="actions">
+              <a href="chart/a4.pdf" id="a4" class="button" download><svg aria-hidden="true"><use href="#download"/></svg>A4 · PDF</a>
+              <a href="chart/carta.pdf" id="letter" class="button" download><svg aria-hidden="true"><use href="#download"/></svg><span data-t="letter">Carta · PDF</span></a>
+            </div>
+          </div>
+        </section>
+        <section class="step">
+          <span class="number" aria-hidden="true">02</span>
+          <div><h2 data-t="shot">Toma una foto</h2>
+            <p data-t="shotInfo">Incluye las cuatro marcas y enfoca la cruz central.</p>
+          </div>
+        </section>
+        <section class="step">
+          <span class="number" aria-hidden="true">03</span>
+          <div><h2 data-t="analyze">Analiza la foto</h2>
+            <div class="choices">
+              <button class="button primary" type="button" id="choose"><svg aria-hidden="true"><use href="#add"/></svg><span data-t="choose">Elegir foto</span></button>
+              <button class="button" type="button" id="demo"><svg aria-hidden="true"><use href="#play"/></svg><span data-t="try">Probar con un ejemplo</span></button>
+            </div>
+            <p class="local"><svg aria-hidden="true"><use href="#lock"/></svg><span data-t="local">La imagen se procesa en tu dispositivo.</span></p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </section>
+  <input type="file" id="file" hidden accept="image/jpeg,image/png,image/webp,image/heic,image/heif,.jpg,.jpeg,.png,.webp,.heic,.heif">
+  <section id="result" aria-labelledby="resultTitle" hidden>
+    <div class="heading">
+      <div class="row">
+        <h1 id="resultTitle" tabindex="-1" data-t="reading">Lectura de la carta</h1>
+        <button class="button back" id="backButton" type="button"><svg aria-hidden="true"><use href="#back"/></svg><span data-t="back">Volver</span></button>
+      </div>
+      <div class="tools">
+        <p class="lead" id="source"></p>
+        <div class="segments" id="examples">
+          <button data-kind="sharp" data-t="sharp">Nítida</button>
+          <button data-kind="soft" data-t="soft">Desenfocada</button>
+          <button data-kind="different" data-t="different">Patrón distinto</button>
+        </div>
+        <div class="segments" id="compare" hidden>
+          <button data-sample="0" data-t="a">Foto A</button>
+          <button data-sample="1" data-t="b">Foto B</button>
+          <button data-sample="2" data-t="delta">Cambios</button>
+        </div>
+      </div>
+    </div>
+    <div class="workbench diagnosis">
+      <div class="stage board">
+        <div class="segments" id="views">
+          <button data-view="read" data-t="read">Lectura</button>
+          <button data-view="errors" data-t="errors">Errores</button>
+          <button data-view="truth" data-t="truth">Original</button>
+        </div>
+        <div class="segments" id="diffViews" hidden>
+          <button data-diff="changes" data-t="delta">Cambios</button>
+          <button data-diff="repeat" data-t="repeat">Repeticiones</button>
+        </div>
+        <canvas id="matrix" width="40" height="40" role="img" aria-label="Celdas leídas"></canvas>
+        <p class="caption" id="caption"></p>
+      </div>
+      <div class="metrics">
+        <h2 id="detail" data-t="detail">Detalle por tamaño</h2>
+        <table aria-labelledby="detail">
+          <thead><tr><th scope="col" data-t="cell">Celda</th><th id="h1" scope="col"></th><th id="h2" scope="col"></th><th id="h3" scope="col"></th></tr></thead>
+          <tbody id="scores"></tbody>
+        </table>
+        <div class="insight" aria-live="polite" aria-atomic="true">
+          <h2 data-t="howToRead">Cómo interpretarlo</h2>
+          <p id="explain"></p>
+        </div>
+        <div class="actions">
+          <button class="button primary" id="another"><svg aria-hidden="true"><use href="#add"/></svg><span id="anotherLabel"></span></button>
+          <button class="button" id="export"><svg aria-hidden="true"><use href="#download"/></svg><span data-t="export">Exportar datos</span></button>
+        </div>
+      </div>
+    </div>
+    <details class="technical" id="technical">
+      <summary data-t="technical">Ver recuentos, escala y estrella central</summary>
+      <div id="diagnostics"></div>
+    </details>
+  </section>
+  <div hidden id="busy" role="status" aria-live="polite"><span data-t="busy">Leyendo la carta…</span></div>
+</main>
+<footer><span>V.I.D.A. Carta</span><button class="link" id="method" data-t="method">Método y límites</button></footer>
+<dialog id="dialog" aria-labelledby="panelTitle">
+  <div class="row">
+    <h2 id="panelTitle"></h2>
+    <button class="iconButton" id="closePanel" aria-label="Cerrar"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  </div>
+  <div id="panel"></div>
+</dialog>
+</body>
+</html>

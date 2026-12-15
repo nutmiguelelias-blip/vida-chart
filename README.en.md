@@ -1,0 +1,30 @@
+# V.I.D.A. Carta
+
+**Can you recover the detail, or does the photo just look sharp?** Print a known pattern and check what survives, one cell at a time. Compare camera settings, scanner output or a photo before and after compression.
+
+**[Open in English](https://nutmiguelelias-blip.github.io/vida-chart/?lang=en)** · [Español](README.md) · [Offline ZIP](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.zip) · [Single HTML file](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.html)
+
+## Quick start
+
+1. Without a printer, choose **Try an example**. Compare **Sharp** with **Wrong pattern**. Both can look crisp. Only one has the right answers.
+2. Print [A4](chart/a4-en.pdf) or [Letter](chart/letter-en.pdf) at actual size, portrait, on matte paper. Disable page fitting. Measure both 100 mm bars with a ruler. The web preview is for viewing only.
+3. Keep the page flat and evenly lit. Hold the camera parallel to the sheet and focus on the central cross. Fill the frame but leave a white margin around all four markers. Choose a JPEG, PNG or WebP photo of the complete chart.
+4. Add a second shot or a compressed copy of the first. Use **Changes** for gains and losses, and **Repeats** to find cells read incorrectly twice. Export a CSV table or JSON report.
+
+The three 20 mm square patches have 40 × 40, 80 × 80 and 160 × 160 cells. Their nominal pitches are 0.500, 0.250 and 0.125 mm. Correct, wrong and unread percentages all use the full cell count of each patch. Rounded totals may differ slightly from 100%. A tiny error rate is weak evidence if most cells are unread.
+
+A community archive could compare two scanning settings with the same paper, distance and light. Repeat the trial on another day and check actual small text before choosing a setting. The result includes the whole print and capture chain. It cannot certify a lens or guarantee readability.
+
+## Local processing
+
+The application does not send images or file metadata anywhere. GitHub Pages serves the website files on initial load. For a disconnected session, extract the ZIP and open `index.html` or save the single HTML version to a computer. Use **EN** in the menu. No installation is needed. No external fonts, analytics or model calls are included.
+
+HEIC depends on browser support. For DNG or unsupported formats, export a high quality copy. Only the exported copy is measured. The limit is 45 MB and 52 MP per input. Images are analysed at up to 16 MP and 6,000 pixels on the longest side to limit memory use. The effective size is reported.
+
+## Evidence and development
+
+This is an experimental release with [digital tests and negative controls](docs/RESULTS.md). Independent physical validation on printed charts is still needed. See the [method](docs/METHOD.md), [field protocol](docs/FIELD.md) and [contributor guide](CONTRIBUTING.md).
+
+Run `npm test` and `npm start` with Node.js 22 or later. No runtime packages are needed. Open the local address shown in the terminal.
+
+Copyright © 2026 nutmiguelelias-blip and V.I.D.A. Carta contributors. The original source and charts are available under the [MIT License](LICENSE). Retain the notice with copies and modifications.
