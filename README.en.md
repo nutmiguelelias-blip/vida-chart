@@ -1,15 +1,20 @@
 # V.I.D.A. Carta
 
-**Can you recover the detail, or does the photo just look sharp?** Print a known pattern and check what survives, one cell at a time. Compare camera settings, scanner output or a photo before and after compression.
+**[Try the chart without a printer](https://nutmiguelelias-blip.github.io/vida-chart/?lang=en)**. Choose **Try an example** and compare **Sharp** with **Wrong pattern**. Both can look crisp. The 33,600 known cells let us count correct, incorrect and unread cells.
 
-**[Open in English](https://nutmiguelelias-blip.github.io/vida-chart/?lang=en)** · [Español](README.md) · [Offline ZIP](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.zip) · [Single HTML file](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.html) · [Hugging Face](https://huggingface.co/spaces/Mikimouse2298/vida-chart)
+[Español](README.md) · [Offline ZIP](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.zip) · [Single HTML file](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.html) · [Hugging Face](https://huggingface.co/spaces/Mikimouse2298/vida-chart)
+
+## What is it for?
+
+Before digitizing old photos or documents, photograph the same chart with two settings. Look for the one that preserves more correct cells and check where detail gets lost. You can also compare a file with a compressed copy.
+
+Carta measures a known target. It cannot tell whether a restored face or letter in a photo without a reference is historically accurate. [V.I.D.A. Forge](https://github.com/nutmiguelelias-blip/vida-forge#english) explores that separate research question.
 
 ## Quick start
 
-1. Without a printer, choose **Try an example**. Compare **Sharp** with **Wrong pattern**. Both can look crisp. Only one has the right answers.
-2. Print [A4](chart/a4-en.pdf) or [Letter](chart/letter-en.pdf) at actual size, portrait, on matte paper. Disable page fitting. Measure both 100 mm bars with a ruler. The web preview is for viewing only.
-3. Keep the page flat and evenly lit. Hold the camera parallel to the sheet and focus on the central cross. Fill the frame but leave a white margin around all four markers. Choose a JPEG, PNG or WebP photo of the complete chart.
-4. Add a second shot or a compressed copy of the first. Use **Changes** for gains and losses, and **Repeats** to find cells read incorrectly twice. Export a CSV table or JSON report.
+1. Print [A4](chart/a4-en.pdf) or [Letter](chart/letter-en.pdf) at actual size, portrait, on matte paper. Disable page fitting. Measure both 100 mm bars with a ruler. The web preview is for viewing only.
+2. Keep the page flat and evenly lit. Hold the camera parallel to the sheet and focus on the central cross. Fill the frame but leave a white margin around all four markers. Choose a JPEG, PNG or WebP photo of the complete chart.
+3. Add a second shot or a compressed copy of the first. Use **Changes** for gains and losses, and **Repeats** to find cells read incorrectly twice. Export a CSV table or JSON report.
 
 The three 20 mm square patches have 40 × 40, 80 × 80 and 160 × 160 cells. Their nominal pitches are 0.500, 0.250 and 0.125 mm. Correct, wrong and unread percentages all use the full cell count of each patch. Rounded totals may differ slightly from 100%. A tiny error rate is weak evidence if most cells are unread.
 
@@ -27,10 +32,12 @@ This is an experimental release with [digital tests and negative controls](docs/
 
 Run `npm test` and `npm start` with Node.js 22 or later. No runtime packages are needed. Open the local address shown in the terminal.
 
+## Credits
+
+Miguel coordinated the project. AI models helped write the code, prepare the tests and document the results. The chart is analyzed on your device. Your photos are not sent to an AI model.
+
 Copyright © 2026 nutmiguelelias-blip and V.I.D.A. Carta contributors. The original source and charts are available under the [MIT License](LICENSE). Retain the notice with copies and modifications.
 
-## Buy me a coffee ☕
+## Optional support
 
-If this helped you, [buy me a coffee for **50 MXN** on Ko-fi](https://ko-fi.com/01393067). Help keep a hungry developer fed! 😄
-
-Donations are optional. The tool stays free and open source.
+If VIDA helped you, [buy me a **3 USD** coffee or support the project with **7 USD**](https://ko-fi.com/01393067). If you can’t contribute today, enjoy the tool just the same. It’s free.

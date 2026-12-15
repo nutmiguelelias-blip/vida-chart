@@ -1,14 +1,19 @@
 # V.I.D.A. Carta
 
-**¿Se puede leer el detalle o solo parece nítido?** Imprime una hoja con un patrón conocido, toma una foto y comprueba, celda por celda, qué información se conserva. La herramienta sirve para comparar dos ajustes de cámara, dos exportaciones o una imagen antes y después de comprimirla.
+**[Prueba la carta sin impresora](https://nutmiguelelias-blip.github.io/vida-chart/)**. Pulsa **Probar con un ejemplo** y compara **Nítida** con **Patrón distinto**. Las dos pueden parecer nítidas. Como conocemos las 33 600 celdas originales, podemos contar cuáles se leen bien, cuáles cambiaron y cuáles quedaron sin leer.
 
-**[Abrir la herramienta](https://nutmiguelelias-blip.github.io/vida-chart/)** · [English](README.en.md) · [Descargar sin conexión](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.zip) · [Un solo HTML](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.html) · [Hugging Face](https://huggingface.co/spaces/Mikimouse2298/vida-chart)
+[English](README.en.md) · [Descargar sin conexión](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.zip) · [Un solo HTML](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.html) · [Hugging Face](https://huggingface.co/spaces/Mikimouse2298/vida-chart)
 
 ![Lectura del ejemplo de desenfoque, con las celdas inciertas en gris](docs/demo.png)
 
+## ¿Para qué sirve?
+
+Antes de digitalizar fotos antiguas o documentos, fotografía la misma carta con dos ajustes. Compara cuántas celdas correctas conserva cada uno y en qué zonas se pierde detalle. También puedes probar qué cambia al comprimir una copia.
+
+Carta mide la reproducción de un patrón conocido. En una foto antigua sin referencia no puede determinar si una arruga, una letra o una cara restaurada coincide con el original. [V.I.D.A. Forge](https://github.com/nutmiguelelias-blip/vida-forge#para-qué-sirve) investiga esa pregunta en un proyecto independiente.
+
 ## En un minuto
 
-- **Sin impresora.** Pulsa **Probar con un ejemplo**. Cambia de **Nítida** a **Patrón distinto**. Las dos imágenes pueden tener bordes muy definidos. Solo una contiene las respuestas correctas.
 - **Con impresora.** Descarga [A4](chart/a4.pdf) o [Carta](chart/carta.pdf). Imprime en vertical, al 100 %, sin ajustar a página. Mide con una regla los dos tramos de 100 mm. No imprimas la vista previa de la web.
 - **Con tu cámara.** Apoya la hoja en una superficie plana, usa luz pareja, coloca la cámara paralela al papel, llena el encuadre sin cortar ninguna marca y enfoca la cruz central. Elige una foto JPEG, PNG o WebP de la hoja completa.
 - **Con dos fotos.** Compara la original con una copia comprimida. En **Cambios** verás qué posiciones mejoran o empeoran. En **Repeticiones**, el naranja indica dos errores en el mismo lugar. Exporta la tabla CSV o el informe JSON.
@@ -25,7 +30,7 @@ La carta está disponible también [en inglés A4](chart/a4-en.pdf) y [en inglé
 
 Los porcentajes tienen como denominador todas las celdas del cuadro. Por redondeo pueden no sumar exactamente 100 %. Una imagen en la que casi todo queda sin leer aporta poca evidencia, incluso si la tasa de error es pequeña. El lector localiza las marcas, clasifica las celdas y después consulta la clave.
 
-**Caso de uso.** Antes de digitalizar un archivo comunitario, fotografía la carta con dos configuraciones. Conserva el mismo papel, distancia y luz. Antes de elegir una, revisa también documentos de prueba con texto pequeño y repite en otra sesión. El resultado abarca papel, impresora, captura, formato y procesado. No certifica una cámara ni garantiza la legibilidad de un documento.
+Mantén el mismo papel, distancia y luz. Antes de elegir una configuración, revisa también documentos de prueba con texto pequeño y repite en otra sesión. El resultado abarca papel, impresora, captura, formato y procesado. No certifica una cámara ni garantiza la legibilidad de un documento.
 
 ## Privacidad y compatibilidad
 
@@ -42,10 +47,12 @@ El análisis se ejecuta en el dispositivo. La aplicación no envía imágenes, n
 - Con Node.js 22 o posterior, ejecuta `npm test` y `npm start`. No se requiere `npm install`. Abre la dirección local que aparece en la terminal.
 - [Guía de reproducción y contribuciones](CONTRIBUTING.md). Los informes de prueba deben omitir fotografías, nombres, ubicaciones y metadatos.
 
+## Créditos
+
+Miguel coordinó el proyecto. Los modelos de IA ayudaron a escribir el código, preparar las pruebas y documentar los resultados. El análisis de la carta se hace en tu dispositivo. Tus fotos no se envían a un modelo.
+
 Copyright © 2026 nutmiguelelias-blip y colaboradores de V.I.D.A. Carta. [Licencia MIT](LICENSE) para el código y las cartas originales. Conserva el aviso en las copias y versiones modificadas.
 
-## ¿Me invitas un café? ☕
+## Apoyo voluntario
 
-Si esta herramienta te sirvió, [invítame un café de **50 MXN** en Ko-fi](https://ko-fi.com/01393067). ¡Que si no, me muero de hambre! JAJAJAJ 😄
-
-La aportación es voluntaria. La herramienta sigue siendo gratuita y de código abierto.
+Si VIDA te sirvió, [invítame un café de **3 USD** o apoya el proyecto con **7 USD**](https://ko-fi.com/01393067). Si hoy no puedes, disfruta la herramienta igual. Es gratis.
