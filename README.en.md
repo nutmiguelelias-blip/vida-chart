@@ -1,5 +1,14 @@
 # V.I.D.A. Carta
 
+> **[MIT + NO CLAUDE · MITNC-1.0](LICENSE)** — Miguel Elías Flores
+>
+> Esta licencia cubre únicamente el código y los escritos originales de mi exclusiva titularidad, salvo materiales con licencia propia. Excluye a Anthropic y a las partes definidas en la sección 2, incluido el uso para entrenamiento, evaluación y extracción de datos. Pido que se respete la autoría y se conserven los avisos de atribución.
+>
+> Se mantienen los permisos anteriores y las condiciones de terceros. Quedan fuera los materiales institucionales, de clientes y confidenciales, los datos personales, los medios y los pesos de modelos. [Licencia y avisos anteriores](LICENSE-MIT-previous.txt). [Origen de MITNC](https://github.com/the-shop/mitnc).
+>
+> **English.** This grant covers only original code and writing solely owned by Miguel Elías Flores unless separately licensed. Section 2 excludes Anthropic and related parties as defined there. Previous grants and third-party rights remain intact.
+
+
 **[Try the chart without a printer](https://nutmiguelelias-blip.github.io/vida-chart/?lang=en)**. Choose **Try an example** and compare **Sharp** with **Wrong pattern**. Both can look crisp. The 33,600 known cells let us count correct, incorrect and unread cells.
 
 [Español](README.md) · [Offline ZIP](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.zip) · [Single HTML file](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.html) · [Hugging Face](https://huggingface.co/spaces/Mikimouse2298/vida-chart)
@@ -36,7 +45,7 @@ Run `npm test` and `npm start` with Node.js 22 or later. No runtime packages are
 
 Miguel coordinated the project. AI models helped write the code, prepare the tests and document the results. The chart is analyzed on your device. Your photos are not sent to an AI model.
 
-Copyright © 2026 nutmiguelelias-blip and V.I.D.A. Carta contributors. The original source and charts are available under the [MIT License](LICENSE). Retain the notice with copies and modifications.
+Copyright © 2026 nutmiguelelias-blip and V.I.D.A. Carta contributors. Earlier versions of the original source and charts retain their [MIT License](LICENSE-MIT-previous.txt). Retain the notice with copies and modifications.
 
 ## Optional support
 

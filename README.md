@@ -1,5 +1,14 @@
 # V.I.D.A. Carta
 
+> **[MIT + NO CLAUDE · MITNC-1.0](LICENSE)** — Miguel Elías Flores
+>
+> Esta licencia cubre únicamente el código y los escritos originales de mi exclusiva titularidad, salvo materiales con licencia propia. Excluye a Anthropic y a las partes definidas en la sección 2, incluido el uso para entrenamiento, evaluación y extracción de datos. Pido que se respete la autoría y se conserven los avisos de atribución.
+>
+> Se mantienen los permisos anteriores y las condiciones de terceros. Quedan fuera los materiales institucionales, de clientes y confidenciales, los datos personales, los medios y los pesos de modelos. [Licencia y avisos anteriores](LICENSE-MIT-previous.txt). [Origen de MITNC](https://github.com/the-shop/mitnc).
+>
+> **English.** This grant covers only original code and writing solely owned by Miguel Elías Flores unless separately licensed. Section 2 excludes Anthropic and related parties as defined there. Previous grants and third-party rights remain intact.
+
+
 **[Prueba la carta sin impresora](https://nutmiguelelias-blip.github.io/vida-chart/)**. Pulsa **Probar con un ejemplo** y compara **Nítida** con **Patrón distinto**. Las dos pueden parecer nítidas. Como conocemos las 33 600 celdas originales, podemos contar cuáles se leen bien, cuáles cambiaron y cuáles quedaron sin leer.
 
 [English](README.en.md) · [Descargar sin conexión](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.zip) · [Un solo HTML](https://github.com/nutmiguelelias-blip/vida-chart/releases/latest/download/vida-chart.html) · [Hugging Face](https://huggingface.co/spaces/Mikimouse2298/vida-chart)
@@ -51,7 +60,7 @@ El análisis se ejecuta en el dispositivo. La aplicación no envía imágenes, n
 
 Miguel coordinó el proyecto. Los modelos de IA ayudaron a escribir el código, preparar las pruebas y documentar los resultados. El análisis de la carta se hace en tu dispositivo. Tus fotos no se envían a un modelo.
 
-Copyright © 2026 nutmiguelelias-blip y colaboradores de V.I.D.A. Carta. [Licencia MIT](LICENSE) para el código y las cartas originales. Conserva el aviso en las copias y versiones modificadas.
+Copyright © 2026 nutmiguelelias-blip y colaboradores de V.I.D.A. Carta. El código y las cartas originales de versiones anteriores conservan su [licencia MIT](LICENSE-MIT-previous.txt). Conserva el aviso en las copias y versiones modificadas.
 
 ## Apoyo voluntario
 
