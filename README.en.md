@@ -47,6 +47,10 @@ Miguel coordinated the project. AI models helped write the code, prepare the tes
 
 Copyright © 2026 nutmiguelelias-blip and V.I.D.A. Carta contributors. Earlier versions of the original source and charts retain their [MIT License](LICENSE-MIT-previous.txt). Retain the notice with copies and modifications.
 
+## Optional reports for studios
+
+Carta and its data exports remain free. [V.I.D.A. Scan Report](https://vida-scan-report.lucifermorningstarq.chatgpt.site/) turns two readings into a PDF with your studio name. The offline tool costs US$7. For US$12, I also prepare one report from your chart readings. Your client photos stay with you.
+
 ## Optional support
 
 If VIDA helped you, [buy me a **3 USD** coffee or support the project with **7 USD**](https://ko-fi.com/01393067). If you can’t contribute today, enjoy the tool just the same. It’s free.
