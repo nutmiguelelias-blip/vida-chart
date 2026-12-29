@@ -62,6 +62,10 @@ Miguel coordinó el proyecto. Los modelos de IA ayudaron a escribir el código, 
 
 Copyright © 2026 nutmiguelelias-blip y colaboradores de V.I.D.A. Carta. El código y las cartas originales de versiones anteriores conservan su [licencia MIT](LICENSE-MIT-previous.txt). Conserva el aviso en las copias y versiones modificadas.
 
+## Informes opcionales para estudios
+
+Carta y la exportación de datos siguen siendo gratuitas. [V.I.D.A. Scan Report](https://vida-scan-report.lucifermorningstarq.chatgpt.site/es) convierte dos lecturas en un PDF con el nombre de tu estudio. La herramienta sin conexión cuesta US$7. Por US$12 también preparo un informe con tus resultados. Solo necesito las lecturas de la carta, sin fotos de clientes.
+
 ## Apoyo voluntario
 
 Si VIDA te sirvió, [invítame un café de **3 USD** o apoya el proyecto con **7 USD**](https://ko-fi.com/01393067). Si hoy no puedes, disfruta la herramienta igual. Es gratis.
